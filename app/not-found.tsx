@@ -17,7 +17,7 @@ export default function NotFound() {
             Page Not Found
           </h2>
           <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
-            The research page you're looking for doesn't exist or has been moved. 
+            The research page you&apos;re looking for doesn&apos;t exist or has been moved. 
             Explore our active research wings below or return to the main page.
           </p>
           
